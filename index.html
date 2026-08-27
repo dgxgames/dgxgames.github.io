@@ -1,302 +1,315 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Indian Gaming Hub - Indian Vehicles Simulator 3D updates, downloads and gaming news.">
-  <meta name="monetag" content="0d6646af19e72bb5f781ba5464eeb357">
-  <title>Indian Gaming Hub | Indian Vehicles Simulator 3D</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <link rel="stylesheet" href="style.css">
+<title>Indian Gaming Updates</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    min-height:100vh;
+    color:white;
+    background:
+        radial-gradient(circle at 20% 20%, #006eff44, transparent 30%),
+        radial-gradient(circle at 80% 70%, #ff008844, transparent 30%),
+        linear-gradient(135deg,#02030a,#0b1224,#02030a);
+    overflow-x:hidden;
+}
+
+/* Animated background */
+body::before{
+    content:"";
+    position:fixed;
+    inset:-50%;
+    background-image:
+        radial-gradient(circle,#ffffff 1px,transparent 1.5px),
+        radial-gradient(circle,#00c8ff 1px,transparent 1.5px);
+    background-size:90px 90px,140px 140px;
+    opacity:.25;
+    animation:moveStars 18s linear infinite;
+    pointer-events:none;
+}
+
+@keyframes moveStars{
+    from{
+        transform:translate(0,0);
+    }
+    to{
+        transform:translate(90px,90px);
+    }
+}
+
+.container{
+    position:relative;
+    z-index:1;
+    max-width:1100px;
+    margin:auto;
+    padding:55px 20px;
+}
+
+.header{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.small-title{
+    color:#55dfff;
+    letter-spacing:5px;
+    font-size:14px;
+    margin-bottom:15px;
+}
+
+.header h1{
+    font-size:clamp(38px,8vw,80px);
+    line-height:.95;
+    font-weight:900;
+    text-transform:uppercase;
+    text-shadow:0 0 25px #00bfff88;
+}
+
+.header p{
+    margin-top:18px;
+    color:#b7c0d2;
+    font-size:16px;
+}
+
+/* Cards */
+.cards{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+}
+
+.card{
+    position:relative;
+    min-height:500px;
+    border-radius:25px;
+    overflow:hidden;
+    text-decoration:none;
+    color:white;
+    background:#080b14;
+    border:1px solid #ffffff22;
+    box-shadow:0 20px 70px #00000088;
+    transition:.35s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    border-color:#00d9ff99;
+    box-shadow:0 25px 80px #00bfff33;
+}
+
+.image{
+    height:290px;
+    background-size:cover;
+    background-position:center;
+    position:relative;
+}
+
+.image::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(
+        transparent 20%,
+        #080b14 100%
+    );
+}
+
+/* Game images */
+.vehicles-image{
+    background-image:url(
+    "https://c.clc2l.com/c/screenshot/i/I/n/Indian-Vehicles-Simulator-3d-HxqKF8.jpg"
+    );
+}
+
+.desi-image{
+    background-image:url(
+    "https://docstore.indusappstore.com/public/external/indus-images/preview_images/ss3_413da8cb-ef29-4a38-a24d-51c0cc1ba3c0.webp"
+    );
+}
+
+.content{
+    position:relative;
+    z-index:2;
+    margin-top:-35px;
+    padding:0 25px 30px;
+}
+
+.tag{
+    display:inline-block;
+    padding:8px 13px;
+    border-radius:30px;
+    background:#00000099;
+    border:1px solid #ffffff22;
+    color:#7fe8ff;
+    font-size:11px;
+    letter-spacing:2px;
+}
+
+.content h2{
+    font-size:clamp(25px,4vw,40px);
+    line-height:1.05;
+    margin:15px 0 22px;
+}
+
+.button{
+    display:block;
+    text-align:center;
+    padding:17px;
+    border-radius:14px;
+    background:linear-gradient(90deg,#087cf0,#00c8ff);
+    font-size:17px;
+    font-weight:bold;
+    letter-spacing:1px;
+    box-shadow:0 0 25px #00bfff44;
+}
+
+.desi .button{
+    background:linear-gradient(90deg,#9918ff,#ff267f);
+    box-shadow:0 0 25px #ff268044;
+}
+
+.info{
+    text-align:center;
+    margin-top:25px;
+    color:#7e899d;
+    font-size:13px;
+}
+
+footer{
+    text-align:center;
+    margin-top:40px;
+    color:#687386;
+    font-size:12px;
+}
+
+/* Mobile */
+@media(max-width:760px){
+
+    .container{
+        padding:35px 15px;
+    }
+
+    .cards{
+        grid-template-columns:1fr;
+    }
+
+    .card{
+        min-height:450px;
+    }
+
+    .image{
+        height:250px;
+    }
+}
+</style>
 </head>
 
 <body>
 
-<header class="topbar">
-  <div class="container nav">
-    <a class="logo" href="#home">INDIAN <span>GAMING</span> HUB</a>
+<div class="container">
 
-    <button class="menu" onclick="toggleMenu()">☰</button>
+    <div class="header">
 
-    <nav id="navLinks">
-      <a href="#home">Home</a>
-      <a href="#updates">Updates</a>
-      <a href="#games">Games</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </div>
-</header>
+        <div class="small-title">
+            GAMING UPDATE HUB
+        </div>
 
-<main>
+        <h1>
+            INDIAN GAMING<br>
+            UPDATES
+        </h1>
 
-<section class="hero" id="home">
-  <div class="container hero-content">
+        <p>
+            Get the latest updates for your favourite Indian simulator games.
+        </p>
 
-    <p class="badge">LATEST GAMING UPDATES</p>
-
-    <h1>
-      INDIAN VEHICLES<br>
-      <span>SIMULATOR 3D</span>
-    </h1>
-
-    <p class="hero-text">
-      Latest Indian gaming updates, vehicles, NPCs, mods and game news.
-    </p>
-
-    <div class="buttons">
-      <a class="btn primary"
-         href="https://play.google.com/store/apps/details?id=com.ANGamingStudio.IndianVehiclesSimulator3d"
-         target="_blank">
-         DOWNLOAD GAME
-      </a>
-
-      <a class="btn secondary" href="#updates">
-        VIEW UPDATES
-      </a>
     </div>
 
-  </div>
-</section>
-
-
-<section id="updates" class="section">
-
-  <div class="container">
-
-    <p class="eyebrow">WHAT'S NEW</p>
-
-    <h2>Latest Updates</h2>
 
     <div class="cards">
 
-      <article class="card">
-        <div class="card-icon">🚗</div>
+        <!-- Indian Vehicles -->
+        <a
+        class="card"
+        href="https://cutx.in/UpdateLink1"
+        target="_blank"
+        rel="noopener noreferrer">
 
-        <div>
-          <span class="date">NEW UPDATE</span>
+            <div class="image vehicles-image"></div>
 
-          <h3>New Vehicles Added</h3>
+            <div class="content">
 
-          <p>
-            Explore new Indian vehicles and enjoy the latest gameplay features.
-          </p>
-        </div>
-      </article>
+                <span class="tag">
+                    GAME UPDATE 01
+                </span>
 
+                <h2>
+                    INDIAN VEHICLES<br>
+                    SIMULATOR 3D<br>
+                    UPDATE
+                </h2>
 
-      <article class="card">
-        <div class="card-icon">🇮🇳</div>
+                <span class="button">
+                    GET UPDATE
+                </span>
 
-        <div>
-          <span class="date">SPECIAL UPDATE</span>
+            </div>
 
-          <h3>Independence Day Update</h3>
-
-          <p>
-            Celebrate Independence Day with Indian themed content and flags.
-          </p>
-        </div>
-      </article>
-
-
-      <article class="card">
-        <div class="card-icon">👤</div>
-
-        <div>
-          <span class="date">GAME UPDATE</span>
-
-          <h3>New NPCs Added</h3>
-
-          <p>
-            New characters and NPCs make the game world more realistic.
-          </p>
-        </div>
-      </article>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<section id="games" class="section alt">
-
-  <div class="container">
-
-    <p class="eyebrow">FEATURED GAME</p>
-
-    <h2>Indian Vehicles Simulator 3D</h2>
-
-    <div class="game-panel">
-
-      <div class="game-art">
-        <div class="speed">
-          IVS<br>
-          <b>3D</b>
-        </div>
-      </div>
-
-
-      <div class="game-info">
-
-        <h3>Indian Vehicles Simulator 3D</h3>
-
-        <p>
-          Drive Indian vehicles, explore the map and enjoy new updates,
-          mods and gameplay features.
-        </p>
-
-        <ul>
-          <li>Indian vehicles</li>
-          <li>Open world driving</li>
-          <li>New NPCs and updates</li>
-          <li>Regular game updates</li>
-          <li>Made by AN Gaming Studio</li>
-        </ul>
-
-        <br><br>
-
-        <a class="btn primary"
-           href="https://play.google.com/store/apps/details?id=com.ANGamingStudio.IndianVehiclesSimulator3d"
-           target="_blank">
-           DOWNLOAD ON PLAY STORE
         </a>
 
-      </div>
 
-    </div>
+        <!-- Indian Desi -->
+        <a
+        class="card desi"
+        href="https://cutx.in/UpdateLink2"
+        target="_blank"
+        rel="noopener noreferrer">
 
-  </div>
+            <div class="image desi-image"></div>
 
-</section>
+            <div class="content">
 
+                <span class="tag">
+                    GAME UPDATE 02
+                </span>
 
-<section class="section">
+                <h2>
+                    INDIAN DESI LIFE<br>
+                    SIMULATOR 3D<br>
+                    UPDATE
+                </h2>
 
-  <div class="container">
+                <span class="button">
+                    GET UPDATE
+                </span>
 
-    <p class="eyebrow">WHY VISIT</p>
+            </div>
 
-    <h2>Everything Gaming In One Place</h2>
-
-    <div class="features">
-
-      <div>
-        <strong>01</strong>
-        <h3>Fast Updates</h3>
-        <p>
-          Get the latest gaming updates and news.
-        </p>
-      </div>
-
-
-      <div>
-        <strong>02</strong>
-        <h3>Game Downloads</h3>
-        <p>
-          Find official game and update links easily.
-        </p>
-      </div>
-
-
-      <div>
-        <strong>03</strong>
-        <h3>Mobile Friendly</h3>
-        <p>
-          Website works smoothly on Android phones and computers.
-        </p>
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<section id="about" class="section alt">
-
-  <div class="container narrow">
-
-    <p class="eyebrow">ABOUT US</p>
-
-    <h2>Indian Gaming Hub</h2>
-
-    <p>
-      Indian Gaming Hub is a gaming website focused on Indian games,
-      vehicle simulator updates, gaming news, downloads and entertainment.
-    </p>
-
-  </div>
-
-</section>
-
-
-<section id="contact" class="section">
-
-  <div class="container narrow">
-
-    <p class="eyebrow">GET IN TOUCH</p>
-
-    <h2>Contact Us</h2>
-
-    <p>
-      For business and website related enquiries, contact us through email.
-    </p>
-
-    <br>
-
-    <a class="btn secondary"
-       href="mailto:dagarsonu486@gmail.com">
-       dagarsonu486@gmail.com
-    </a>
-
-  </div>
-
-</section>
-
-</main>
-
-
-<footer>
-
-  <div class="container footer-grid">
-
-    <div>
-
-      <div class="logo">
-        INDIAN <span>GAMING</span> HUB
-      </div>
-
-      <p>
-        Gaming updates, news and simulator content.
-      </p>
+        </a>
 
     </div>
 
 
-    <div class="footer-links">
-
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="disclaimer.html">Disclaimer</a>
-
+    <div class="info">
+        Tap on a game to open its update link.
     </div>
 
-  </div>
 
+    <footer>
+        Indian Gaming Updates • Fan-made update hub
+    </footer>
 
-  <div class="copyright">
-    © 2026 Indian Gaming Hub. All Rights Reserved.
-  </div>
-
-</footer>
-
-
-<script src="script.js"></script>
+</div>
 
 </body>
 </html>
