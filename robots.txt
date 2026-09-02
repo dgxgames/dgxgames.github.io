@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gameupdatelink.github.io/indian-gaming-hub/sitemap.xml
