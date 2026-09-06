@@ -1,1101 +1,851 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Indian Gaming Hub - Indian Games, Updates & Screenshots</title>
-
-<meta name="description" content="Indian Gaming Hub par Indian Vehicles Simulator 3D, Indian Desi Life Simulator 3D aur popular Indian simulator games ke official links, screenshots, features aur latest updates dekhein.">
-<meta name="keywords" content="Indian Vehicles Simulator 3D, Indian Desi Life Simulator 3D, Indian tractor games, Indian simulator games, Indian gaming hub, game updates">
-
-<meta name="robots" content="index, follow">
-<meta name="theme-color" content="#080b12">
-
-<!-- GOOGLE ADSENSE -->
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6935473713027097"
-crossorigin="anonymous"></script>
-
-<style>
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-scroll-behavior:smooth
-}
-
-body{
-font-family:Arial,Helvetica,sans-serif;
-background:#070a10;
-color:#fff;
-line-height:1.6
-}
-
-a{
-text-decoration:none;
-color:inherit
-}
-
-img{
-width:100%;
-display:block
-}
-
-header{
-position:sticky;
-top:0;
-z-index:999;
-background:rgba(7,10,16,.96);
-backdrop-filter:blur(15px);
-border-bottom:1px solid #222938
-}
-
-.nav{
-max-width:1250px;
-margin:auto;
-height:72px;
-padding:0 20px;
-display:flex;
-align-items:center;
-justify-content:space-between
-}
-
-.logo{
-font-size:23px;
-font-weight:900
-}
-
-.logo span{
-color:#ff3d71
-}
-
-.nav-links{
-display:flex;
-gap:28px;
-list-style:none
-}
-
-.nav-links a{
-color:#b8c0d0;
-font-size:14px;
-font-weight:bold
-}
-
-.nav-links a:hover{
-color:#ff3d71
-}
-
-.menu{
-display:none;
-font-size:28px
-}
-
-.hero{
-min-height:620px;
-display:flex;
-align-items:center;
-background:
-radial-gradient(circle at 80% 20%,rgba(255,61,113,.25),transparent 30%),
-radial-gradient(circle at 15% 80%,rgba(75,90,255,.20),transparent 35%),
-linear-gradient(135deg,#080b12,#111827)
-}
-
-.hero-inner{
-max-width:1250px;
-width:100%;
-margin:auto;
-padding:80px 20px
-}
-
-.badge{
-display:inline-block;
-border:1px solid #343c4d;
-background:#111722;
-color:#ff668d;
-border-radius:30px;
-padding:8px 15px;
-font-size:12px;
-font-weight:bold;
-margin-bottom:20px
-}
-
-.hero h1{
-font-size:clamp(43px,7vw,82px);
-line-height:1;
-max-width:900px;
-margin-bottom:25px
-}
-
-.hero h1 span{
-color:#ff3d71
-}
-
-.hero p{
-max-width:700px;
-color:#9aa4b7;
-font-size:18px;
-margin-bottom:30px
-}
-
-.buttons{
-display:flex;
-gap:13px;
-flex-wrap:wrap
-}
-
-.btn{
-display:inline-block;
-padding:13px 21px;
-border-radius:9px;
-font-size:13px;
-font-weight:800;
-transition:.25s
-}
-
-.btn-primary{
-background:#ff3d71;
-color:white
-}
-
-.btn-primary:hover{
-transform:translateY(-3px);
-box-shadow:0 10px 30px rgba(255,61,113,.3)
-}
-
-.btn-dark{
-background:#151b27;
-border:1px solid #333c50
-}
-
-.btn-dark:hover{
-border-color:#ff3d71
-}
-
-.ad{
-max-width:1000px;
-min-height:90px;
-margin:30px auto;
-display:flex;
-align-items:center;
-justify-content:center;
-border:1px dashed #30384a;
-border-radius:10px;
-background:#0d121b;
-color:#667085;
-font-size:11px
-}
-
-section{
-max-width:1250px;
-margin:auto;
-padding:75px 20px
-}
-
-.title{
-margin-bottom:35px
-}
-
-.title small{
-color:#ff3d71;
-font-weight:bold;
-letter-spacing:2px;
-text-transform:uppercase
-}
-
-.title h2{
-font-size:40px;
-margin:5px 0
-}
-
-.title p{
-color:#858fa2;
-max-width:700px
-}
-
-.search{
-margin-bottom:35px
-}
-
-.search input{
-width:100%;
-padding:17px 20px;
-background:#10151f;
-border:1px solid #293244;
-border-radius:10px;
-outline:none;
-color:white;
-font-size:15px
-}
-
-.search input:focus{
-border-color:#ff3d71
-}
-
-.games{
-display:grid;
-grid-template-columns:repeat(2,1fr);
-gap:25px
-}
-
-.card{
-background:#10151f;
-border:1px solid #252d3d;
-border-radius:18px;
-overflow:hidden;
-transition:.3s
-}
-
-.card:hover{
-transform:translateY(-6px);
-border-color:#ff3d71;
-box-shadow:0 20px 50px rgba(0,0,0,.3)
-}
-
-.cover{
-height:270px;
-overflow:hidden;
-background:#151b26
-}
-
-.cover img{
-height:100%;
-object-fit:cover;
-transition:.4s
-}
-
-.card:hover .cover img{
-transform:scale(1.05)
-}
-
-.content{
-padding:23px
-}
-
-.content h3{
-font-size:23px;
-margin-bottom:8px
-}
-
-.content p{
-color:#8993a6;
-font-size:14px;
-margin-bottom:18px
-}
-
-.info{
-display:flex;
-gap:8px;
-flex-wrap:wrap;
-margin-bottom:20px
-}
-
-.tag{
-padding:6px 10px;
-border-radius:5px;
-font-size:10px;
-font-weight:bold;
-color:#ff668d;
-background:rgba(255,61,113,.1)
-}
-
-.feature{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:30px
-}
-
-.box{
-background:#10151f;
-border:1px solid #252d3d;
-border-radius:18px;
-padding:32px
-}
-
-.box h2{
-font-size:32px;
-margin-bottom:12px
-}
-
-.box p{
-color:#929bad;
-margin-bottom:20px
-}
-
-.list{
-list-style:none
-}
-
-.list li{
-padding:9px 0;
-border-bottom:1px solid #252d3d;
-color:#c8ceda
-}
-
-.list li:before{
-content:"✓";
-color:#ff3d71;
-font-weight:bold;
-margin-right:10px
-}
-
-.updates{
-display:grid;
-gap:14px
-}
-
-.update{
-display:flex;
-align-items:center;
-justify-content:space-between;
-gap:20px;
-background:#10151f;
-border:1px solid #252d3d;
-border-radius:12px;
-padding:20px
-}
-
-.update h3{
-font-size:17px
-}
-
-.update p{
-color:#7f899b;
-font-size:13px
-}
-
-.gallery{
-display:grid;
-grid-template-columns:repeat(4,1fr);
-gap:15px
-}
-
-.gallery img{
-height:200px;
-object-fit:cover;
-border-radius:12px;
-border:1px solid #252d3d;
-transition:.3s
-}
-
-.gallery img:hover{
-transform:scale(1.03)
-}
-
-.about{
-background:#0d121b;
-max-width:none
-}
-
-.about-inner{
-max-width:1250px;
-margin:auto;
-padding:75px 20px
-}
-
-.about-grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:20px
-}
-
-.about-card{
-background:#111722;
-border:1px solid #252d3d;
-border-radius:14px;
-padding:25px
-}
-
-.about-card h3{
-margin-bottom:8px
-}
-
-.about-card p{
-color:#8993a5;
-font-size:14px
-}
-
-footer{
-border-top:1px solid #202635;
-background:#06080d
-}
-
-.footer{
-max-width:1250px;
-margin:auto;
-padding:45px 20px 25px
-}
-
-.footer-grid{
-display:grid;
-grid-template-columns:2fr 1fr 1fr;
-gap:40px
-}
-
-.footer h3{
-margin-bottom:12px
-}
-
-.footer p,
-.footer a{
-color:#737d90;
-font-size:14px
-}
-
-.footer a{
-display:block;
-margin:7px 0
-}
-
-.footer a:hover{
-color:#ff3d71
-}
-
-.copy{
-border-top:1px solid #202635;
-margin-top:30px;
-padding-top:20px;
-text-align:center;
-color:#5f6879;
-font-size:12px
-}
-
-@media(max-width:800px){
-
-.nav-links{
-display:none;
-position:absolute;
-top:72px;
-left:0;
-right:0;
-background:#090d15;
-flex-direction:column;
-padding:20px;
-border-bottom:1px solid #252d3d
-}
-
-.nav-links.active{
-display:flex
-}
-
-.menu{
-display:block;
-cursor:pointer
-}
-
-.games{
-grid-template-columns:1fr
-}
-
-.feature{
-grid-template-columns:1fr
-}
-
-.gallery{
-grid-template-columns:1fr 1fr
-}
-
-.about-grid{
-grid-template-columns:1fr
-}
-
-.footer-grid{
-grid-template-columns:1fr 1fr
-}
-}
-
-@media(max-width:500px){
-
-.hero{
-min-height:550px
-}
-
-.hero h1{
-font-size:45px
-}
-
-.hero p{
-font-size:15px
-}
-
-.title h2{
-font-size:30px
-}
-
-.gallery img{
-height:150px
-}
-
-.footer-grid{
-grid-template-columns:1fr
-}
-
-.update{
-align-items:flex-start;
-flex-direction:column
-}
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Indian Gaming Hub | Indian Vehicles Simulator 3D & Indian Games</title>
+
+  <meta name="description" content="Indian Gaming Hub - Get Indian Vehicles Simulator 3D, Indian Desi Life Simulator 3D and other Indian driving and farming games with official Google Play links, updates, screenshots and game information.">
+
+  <meta name="keywords" content="Indian Vehicles Simulator 3D, Indian Desi Life Simulator 3D, Indian tractor game, Indian driving game, Indian farming game, Indian simulator games, AN Gaming Studio, Indian Gaming Hub">
+
+  <meta name="robots" content="index, follow">
+  <meta name="googlebot" content="index, follow">
+
+  <link rel="canonical" href="https://gameupdatelink.github.io/indian-gaming-hub/">
+
+  <!-- Google AdSense -->
+  <script async
+    src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6935473713027097"
+    crossorigin="anonymous"></script>
+
+  <!-- AdSense Site Verification -->
+  <meta name="google-adsense-account" content="ca-pub-6935473713027097">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #070b12;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 92%;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(7, 11, 18, 0.95);
+      border-bottom: 1px solid #202938;
+      backdrop-filter: blur(12px);
+    }
+
+    .nav {
+      min-height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .logo span {
+      color: #00d4ff;
+    }
+
+    nav {
+      display: flex;
+      gap: 22px;
+    }
+
+    nav a {
+      color: #cbd5e1;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      color: #00d4ff;
+    }
+
+    .hero {
+      padding: 80px 0 60px;
+      background:
+        radial-gradient(circle at top right, rgba(0,212,255,.18), transparent 35%),
+        radial-gradient(circle at bottom left, rgba(100,50,255,.12), transparent 35%);
+    }
+
+    .hero-content {
+      max-width: 850px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 7px 13px;
+      border: 1px solid #263447;
+      border-radius: 30px;
+      color: #00d4ff;
+      background: #0c131e;
+      font-size: 13px;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 7vw, 72px);
+      line-height: 1.05;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 span {
+      color: #00d4ff;
+    }
+
+    .hero p {
+      color: #aab6c7;
+      font-size: 18px;
+      max-width: 720px;
+      margin-bottom: 30px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 20px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 14px;
+      transition: .2s;
+    }
+
+    .btn-primary {
+      background: #00d4ff;
+      color: #001018;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      border: 1px solid #2c394c;
+      color: #fff;
+      background: #101722;
+    }
+
+    .btn-secondary:hover {
+      border-color: #00d4ff;
+    }
+
+    section {
+      padding: 65px 0;
+    }
+
+    .section-title {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .section-subtitle {
+      color: #8996a8;
+      margin-bottom: 30px;
+    }
+
+    .search-box {
+      margin-bottom: 30px;
+    }
+
+    .search-box input {
+      width: 100%;
+      padding: 16px 18px;
+      background: #0d141e;
+      border: 1px solid #263447;
+      color: #fff;
+      border-radius: 12px;
+      outline: none;
+      font-size: 15px;
+    }
+
+    .search-box input:focus {
+      border-color: #00d4ff;
+    }
+
+    .games-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .game-card {
+      background: #0d141e;
+      border: 1px solid #202c3d;
+      border-radius: 18px;
+      overflow: hidden;
+      transition: .25s;
+    }
+
+    .game-card:hover {
+      transform: translateY(-5px);
+      border-color: #00d4ff;
+    }
+
+    .game-image {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      display: block;
+      background: #111827;
+    }
+
+    .game-info {
+      padding: 22px;
+    }
+
+    .game-info h3 {
+      font-size: 22px;
+      margin-bottom: 8px;
+    }
+
+    .developer {
+      color: #00d4ff;
+      font-size: 13px;
+      margin-bottom: 12px;
+    }
+
+    .game-info p {
+      color: #9ca9b9;
+      font-size: 14px;
+      margin-bottom: 18px;
+    }
+
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 20px;
+    }
+
+    .feature {
+      background: #141e2b;
+      border: 1px solid #253247;
+      padding: 5px 9px;
+      border-radius: 6px;
+      font-size: 11px;
+      color: #cbd5e1;
+    }
+
+    .ad-box {
+      min-height: 100px;
+      margin: 25px 0;
+      border: 1px dashed #344255;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #687588;
+      font-size: 12px;
+      background: #0a1018;
+    }
+
+    .updates {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .update-card {
+      padding: 22px;
+      background: #0d141e;
+      border: 1px solid #202c3d;
+      border-radius: 15px;
+    }
+
+    .update-card .date {
+      color: #00d4ff;
+      font-size: 12px;
+      margin-bottom: 10px;
+    }
+
+    .update-card h3 {
+      margin-bottom: 8px;
+    }
+
+    .update-card p {
+      color: #929eae;
+      font-size: 14px;
+    }
+
+    .screenshots {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+    }
+
+    .screenshots img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 1px solid #202c3d;
+      background: #111827;
+    }
+
+    .about-box {
+      background: #0d141e;
+      border: 1px solid #202c3d;
+      padding: 30px;
+      border-radius: 18px;
+    }
+
+    .about-box p {
+      color: #a1adbc;
+      margin-bottom: 15px;
+    }
+
+    .queries {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px 25px;
+    }
+
+    .queries div {
+      padding: 13px;
+      background: #0d141e;
+      border: 1px solid #202c3d;
+      border-radius: 9px;
+      color: #aab6c7;
+      font-size: 14px;
+    }
+
+    footer {
+      border-top: 1px solid #202938;
+      padding: 35px 0;
+      color: #778498;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    @media (max-width: 850px) {
+      nav {
+        display: none;
+      }
+
+      .games-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .updates {
+        grid-template-columns: 1fr;
+      }
+
+      .screenshots {
+        grid-template-columns: 1fr;
+      }
+
+      .queries {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 500px) {
+      .hero {
+        padding-top: 55px;
+      }
+
+      section {
+        padding: 45px 0;
+      }
+
+      .hero p {
+        font-size: 16px;
+      }
+
+      .game-info {
+        padding: 18px;
+      }
+
+      .btn {
+        width: 100%;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
 <header>
-<div class="nav">
+  <div class="container nav">
+    <a href="#" class="logo">Indian <span>Gaming Hub</span></a>
 
-<a href="#home" class="logo">
-INDIAN<span>GAMING</span> HUB
-</a>
-
-<div class="menu" onclick="toggleMenu()">☰</div>
-
-<ul class="nav-links" id="nav">
-<li><a href="#home">Home</a></li>
-<li><a href="#games">Games</a></li>
-<li><a href="#updates">Updates</a></li>
-<li><a href="#screenshots">Screenshots</a></li>
-<li><a href="#about">About</a></li>
-</ul>
-
-</div>
+    <nav>
+      <a href="#games">Games</a>
+      <a href="#updates">Updates</a>
+      <a href="#screenshots">Screenshots</a>
+      <a href="#about">About</a>
+    </nav>
+  </div>
 </header>
 
+<main>
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+
+        <div class="badge">INDIAN GAMING HUB</div>
 
-<main id="home">
+        <h1>
+          Indian Games.<br>
+          <span>Updates & Downloads.</span>
+        </h1>
 
-<div class="hero">
-<div class="hero-inner">
+        <p>
+          Discover Indian driving, farming, tractor and simulator games.
+          Get game information, latest updates, screenshots and official
+          Google Play download links.
+        </p>
+
+        <div class="buttons">
+          <a href="#games" class="btn btn-primary">Explore Games</a>
+          <a href="#updates" class="btn btn-secondary">Latest Updates</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section id="games">
+    <div class="container">
+
+      <h2 class="section-title">Featured Games</h2>
+      <p class="section-subtitle">
+        Official game pages and information
+      </p>
+
+      <div class="search-box">
+        <input
+          type="text"
+          id="gameSearch"
+          placeholder="Search games..."
+          onkeyup="searchGames()">
+      </div>
+
+      <div class="games-grid" id="gamesGrid">
+
+        <!-- GAME 1 -->
+        <article class="game-card" data-name="Indian Vehicles Simulator 3D">
+
+          <img
+            class="game-image"
+            src="https://play-lh.googleusercontent.com/B4Tcx8fwEnQLHwt4ZKJM2r-doxTv9T7JM-ECX_hGSVewX_yeh6Zau43Hg_rmubN7gppaNljWBfIfakRo1lVG%3Dw526-h296"
+            alt="Indian Vehicles Simulator 3D">
+
+          <div class="game-info">
+
+            <h3>Indian Vehicles Simulator 3D</h3>
+
+            <div class="developer">
+              AN Gaming Studio
+            </div>
+
+            <p>
+              Explore Indian vehicles, tractors, cars, trucks, buses,
+              farming, tochan, police chase, airport, village, city,
+              desert and many other gameplay features.
+            </p>
+
+            <div class="features">
+              <span class="feature">Cars</span>
+              <span class="feature">Tractors</span>
+              <span class="feature">Tochan</span>
+              <span class="feature">Farming</span>
+              <span class="feature">Police Chase</span>
+              <span class="feature">Open World</span>
+            </div>
+
+            <a
+              class="btn btn-primary"
+              href="https://play.google.com/store/apps/details?hl=en&id=com.ANGamingStudio.IndianVehiclesSimulator3d"
+              target="_blank"
+              rel="noopener">
+              Official Google Play
+            </a>
+
+          </div>
+        </article>
+
+
+        <!-- GAME 2 -->
+        <article class="game-card" data-name="Indian Desi Life Simulator 3D">
+
+          <img
+            class="game-image"
+            src="https://play-lh.googleusercontent.com/F3vba3Ve3eJenBjfZNUqHuoNym0S6lo7OEUXJM8JLULrpl6iF26TVQveEByFBOuIS5Lk16Vf2NO-yPi_D-_bdQ%3Dw526-h296"
+            alt="Indian Desi Life Simulator 3D">
+
+          <div class="game-info">
+
+            <h3>Indian Desi Life Simulator 3D</h3>
+
+            <div class="developer">
+              Rk Gaming Studio
+            </div>
+
+            <p>
+              Experience Indian village and city life with farming,
+              tractors, trolleys, construction, mining, customization,
+              tochan and different Indian vehicles.
+            </p>
+
+            <div class="features">
+              <span class="feature">Village</span>
+              <span class="feature">City</span>
+              <span class="feature">Farming</span>
+              <span class="feature">Tractors</span>
+              <span class="feature">Mining</span>
+              <span class="feature">Tochan</span>
+            </div>
+
+            <a
+              class="btn btn-primary"
+              href="https://play.google.com/store/apps/details?id=com.rkgamingstudio.indianlifesimulator3d"
+              target="_blank"
+              rel="noopener">
+              Official Google Play
+            </a>
+
+          </div>
+        </article>
+
+
+        <!-- GAME 3 -->
+        <article class="game-card" data-name="Indian Tractor Driving Farm 3D">
+
+          <img
+            class="game-image"
+            src="https://play-lh.googleusercontent.com/Ok5NfD3PnIw3aO42c7uu7ptTvKzdDma722aEOdQOgfamjdzm8i2mgJK7WrYVKQxRl13ArsiBy2LemnOibnoESK4%3Dw526-h296"
+            alt="Indian Tractor Driving Farm 3D">
+
+          <div class="game-info">
+
+            <h3>Indian Tractor Driving Farm 3D</h3>
+
+            <div class="developer">
+              Xyber Gamez
+            </div>
+
+            <p>
+              Drive Indian tractors and trolleys, plow fields,
+              sow crops, water farms, harvest crops and complete
+              farming missions across 3D countryside environments.
+            </p>
+
+            <div class="features">
+              <span class="feature">Tractors</span>
+              <span class="feature">Farming</span>
+              <span class="feature">Trolley</span>
+              <span class="feature">Missions</span>
+              <span class="feature">Village</span>
+              <span class="feature">Offline</span>
+            </div>
+
+            <a
+              class="btn btn-primary"
+              href="https://play.google.com/store/apps/details?id=com.xyber.indian.tractor.driving.farm"
+              target="_blank"
+              rel="noopener">
+              Official Google Play
+            </a>
+
+          </div>
+        </article>
+
+
+        <!-- GAME 4 -->
+        <article class="game-card" data-name="Indian Tractor PRO Simulation">
+
+          <img
+            class="game-image"
+            src="https://play-lh.googleusercontent.com/yvb1ctRg3oBGmPN9-mcsixOXdsjKOaQPnttHFcqKwla0lq0MidLjkjXOJy_JZEiTqWbcHK9L1AKxVjsyjNQKJHw%3Dw526-h296"
+            alt="Indian Tractor PRO Simulation">
+
+          <div class="game-info">
+
+            <h3>Indian Tractor PRO Simulation</h3>
+
+            <div class="developer">
+              RAJAWAT Entertainment
+            </div>
+
+            <p>
+              A tractor simulation experience with high quality graphics,
+              customization, farming jobs, trolley missions, realistic
+              physics and a large open-world map.
+            </p>
+
+            <div class="features">
+              <span class="feature">HDR Graphics</span>
+              <span class="feature">60+ Levels</span>
+              <span class="feature">Customization</span>
+              <span class="feature">Tractors</span>
+              <span class="feature">Trolley</span>
+              <span class="feature">Open World</span>
+            </div>
+
+            <a
+              class="btn btn-primary"
+              href="https://play.google.com/store/apps/details?hl=en&id=com.rajawat.indiantractorultimate"
+              target="_blank"
+              rel="noopener">
+              Official Google Play
+            </a>
+
+          </div>
+        </article>
+
+      </div>
+
+      <div class="ad-box">
+        Advertisement
+      </div>
+
+    </div>
+  </section>
+
+
+  <section id="updates">
+    <div class="container">
+
+      <h2 class="section-title">Latest Updates</h2>
+      <p class="section-subtitle">
+        New game features and content
+      </p>
+
+      <div class="updates">
+
+        <div class="update-card">
+          <div class="date">LATEST</div>
+          <h3>Indian Vehicles Simulator 3D</h3>
+          <p>
+            New vehicles, farming features, weather, maps, tochan,
+            police chase and other gameplay systems.
+          </p>
+        </div>
+
+        <div class="update-card">
+          <div class="date">LATEST</div>
+          <h3>Indian Desi Life Simulator 3D</h3>
+          <p>
+            New city, Punjab and village map content with vehicles,
+            tractors, trolley, mining, construction and farming features.
+          </p>
+        </div>
 
-<div class="badge">INDIAN GAMING COMMUNITY</div>
-
-<h1>
-Indian Games,
-<span>Updates &</span>
-Screenshots
-</h1>
-
-<p>
-Indian Gaming Hub par popular Indian simulator games ke official
-links, latest updates, screenshots aur detailed game information
-ek hi jagah par dekhein.
-</p>
-
-<div class="buttons">
-<a href="#games" class="btn btn-primary">Explore Games</a>
-<a href="#updates" class="btn btn-dark">Latest Updates</a>
-</div>
-
-</div>
-</div>
-
-
-<div class="ad">
-Advertisement
-</div>
-
-
-<section id="games">
-
-<div class="title">
-<small>Game Collection</small>
-<h2>Featured Indian Games</h2>
-<p>
-Official game pages se verified information aur Play Store links.
-</p>
-</div>
-
-<div class="search">
-<input
-id="search"
-type="text"
-placeholder="Search games..."
-onkeyup="searchGames()">
-</div>
-
-
-<div class="games">
-
-
-<!-- GAME 1 -->
-
-<article class="card">
-
-<div class="cover">
-<img
-src="https://play-lh.googleusercontent.com/B4Tcx8fwEnQLHwt4ZKJM2r-doxTv9T7JM-ECX_hGSVewX_yeh6Zau43Hg_rmubN7gppaNljWBfIfakRo1lVG%3Dw526-h296"
-alt="Indian Vehicles Simulator 3D screenshot">
-</div>
-
-<div class="content">
-
-<h3>Indian Vehicles Simulator 3D</h3>
-
-<p>
-AN Gaming Studio ka Indian driving simulator jisme cars, bikes,
-tractors, trucks, buses, cranes, farming vehicles, aircraft,
-airport, weather system, traffic aur vehicle customization jaise
-features hain.
-</p>
-
-<div class="info">
-<span class="tag">DRIVING</span>
-<span class="tag">VEHICLES</span>
-<span class="tag">FARMING</span>
-<span class="tag">50M+ DOWNLOADS</span>
-</div>
-
-<a
-class="btn btn-primary"
-target="_blank"
-rel="noopener"
-href="https://play.google.com/store/apps/details?id=com.ANGamingStudio.IndianVehiclesSimulator3d">
-PLAY ON GOOGLE PLAY
-</a>
-
-</div>
-</article>
-
-
-<!-- GAME 2 -->
-
-<article class="card">
-
-<div class="cover">
-<img
-src="https://play-lh.googleusercontent.com/F3vba3Ve3eJenBjfZNUqHuoNym0S6lo7OEUXJM8JLULrpl6iF26TVQveEByFBOuIS5Lk16Vf2NO-yPi_D-_bdQ%3Dw526-h296"
-alt="Indian Desi Life Simulator 3D screenshot">
-</div>
-
-<div class="content">
-
-<h3>Indian Desi Life Simulator 3D</h3>
-
-<p>
-Rk Gaming Studio ka desi life simulator jisme city, Punjab,
-village aur farming maps ke saath tractors, cars, trucks, JCB,
-trolley tournaments, farming implements aur vehicle
-customization features milte hain.
-</p>
-
-<div class="info">
-<span class="tag">LIFE SIMULATOR</span>
-<span class="tag">FARMING</span>
-<span class="tag">TRACTORS</span>
-<span class="tag">5M+ DOWNLOADS</span>
-</div>
-
-<a
-class="btn btn-primary"
-target="_blank"
-rel="noopener"
-href="https://play.google.com/store/apps/details?id=com.rkgamingstudio.indianlifesimulator3d">
-PLAY ON GOOGLE PLAY
-</a>
-
-</div>
-</article>
-
-
-<!-- GAME 3 -->
-
-<article class="card">
-
-<div class="cover">
-<img
-src="https://play-lh.googleusercontent.com/Ok5NfD3PnIw3aO42c7uu7ptTvKzdDma722aEOdQOgfamjdzm8i2mgJK7WrYVKQxRl13ArsiBy2LemnOibnoESK4%3Dw526-h296"
-alt="Indian Tractor Driving Farm 3D screenshot">
-</div>
-
-<div class="content">
-
-<h3>Indian Tractor Driving Farm 3D</h3>
-
-<p>
-Xyber Gamez ka farming simulator jisme Indian tractors,
-tractor trolleys, ploughing, sowing, irrigation, harvesting,
-cargo transport aur realistic village environment milta hai.
-</p>
-
-<div class="info">
-<span class="tag">FARMING</span>
-<span class="tag">TRACTOR</span>
-<span class="tag">OFFLINE</span>
-</div>
-
-<a
-class="btn btn-primary"
-target="_blank"
-rel="noopener"
-href="https://play.google.com/store/apps/details?id=com.xyber.indian.tractor.driving.farm">
-PLAY ON GOOGLE PLAY
-</a>
-
-</div>
-</article>
-
-
-<!-- GAME 4 -->
-
-<article class="card">
-
-<div class="cover">
-<img
-src="https://play-lh.googleusercontent.com/yvb1ctRg3oBGmPN9-mcsixOXdsjKOaQPnttHFcqKwla0lq0MidLjkjXOJy_JZEiTqWbcHK9L1AKxVjsyjNQKJHw%3Dw526-h296"
-alt="Indian Tractor PRO Simulation screenshot">
-</div>
-
-<div class="content">
-
-<h3>Indian Tractor PRO Simulation</h3>
-
-<p>
-RAJAWAT Entertainment ka tractor simulator jisme high-quality
-graphics, tractor customization, 60+ levels aur large open-world
-map ke saath tractor trolley missions milte hain.
-</p>
-
-<div class="info">
-<span class="tag">TRACTOR</span>
-<span class="tag">OPEN WORLD</span>
-<span class="tag">60+ LEVELS</span>
-</div>
-
-<a
-class="btn btn-primary"
-target="_blank"
-rel="noopener"
-href="https://play.google.com/store/apps/details?id=com.rajawat.indiantractorultimate">
-PLAY ON GOOGLE PLAY
-</a>
-
-</div>
-</article>
-
-</div>
-
-</section>
-
-
-<div class="ad">
-Advertisement
-</div>
-
-
-<section>
-
-<div class="feature">
-
-<div class="box">
-
-<h2>Why Visit Indian Gaming Hub?</h2>
-
-<p>
-Indian simulator games ko discover karna ab simple hai.
-Hum game information, screenshots aur official Play Store
-pages ko ek clean format mein organize karte hain.
-</p>
-
-<ul class="list">
-<li>Official Google Play links</li>
-<li>Game screenshots</li>
-<li>Game features</li>
-<li>Latest update information</li>
-<li>Mobile friendly design</li>
-<li>Fast search</li>
-</ul>
-
-</div>
-
-
-<div class="box">
-
-<h2>Indian Vehicles Simulator 3D</h2>
-
-<p>
-Indian Vehicles Simulator 3D mein cars, bikes, tractors,
-trucks, buses, cranes, harvesters aur aircraft ke saath
-city, farming, desert, jungle, village, mountain aur airport
-maps available hain.
-</p>
-
-<a
-class="btn btn-primary"
-target="_blank"
-rel="noopener"
-href="https://play.google.com/store/apps/details?id=com.ANGamingStudio.IndianVehiclesSimulator3d">
-VIEW OFFICIAL GAME
-</a>
-
-</div>
-
-</div>
-
-</section>
-
-
-<section id="updates">
-
-<div class="title">
-<small>Latest</small>
-<h2>Game Updates</h2>
-<p>
-Verified Google Play listings ke latest update information.
-</p>
-</div>
-
-<div class="updates">
-
-<div class="update">
-
-<div>
-<h3>Indian Vehicles Simulator 3D</h3>
-<p>
-Latest listing mein NPC Follow System, Kafla Mod,
-Police Chase Mod, Drone Camera, new NPCs aur new vehicles
-listed hain.
-</p>
-</div>
-
-<a
-href="https://play.google.com/store/apps/details?id=com.ANGamingStudio.IndianVehiclesSimulator3d"
-target="_blank"
-class="btn btn-primary">
-VIEW
-</a>
-
-</div>
-
-
-<div class="update">
-
-<div>
-<h3>Indian Desi Life Simulator 3D</h3>
-<p>
-Latest listing mein new city, Punjab/village map improvements,
-new cars, trolley, tractors, mining area, construction area,
-petrol pump aur school listed hain.
-</p>
-</div>
-
-<a
-href="https://play.google.com/store/apps/details?id=com.rkgamingstudio.indianlifesimulator3d"
-target="_blank"
-class="btn btn-primary">
-VIEW
-</a>
-
-</div>
-
-
-<div class="update">
-
-<div>
-<h3>Indian Tractor Driving Farm 3D</h3>
-<p>
-Farming missions, tractors, trolley transport, crops,
-village maps aur offline gameplay features.
-</p>
-</div>
-
-<a
-href="https://play.google.com/store/apps/details?id=com.xyber.indian.tractor.driving.farm"
-target="_blank"
-class="btn btn-primary">
-VIEW
-</a>
-
-</div>
-
-
-<div class="update">
-
-<div>
-<h3>Indian Tractor PRO Simulation</h3>
-<p>
-60+ levels, tractor customization aur large open-world
-tractor driving experience.
-</p>
-</div>
-
-<a
-href="https://play.google.com/store/apps/details?id=com.rajawat.indiantractorultimate"
-target="_blank"
-class="btn btn-primary">
-VIEW
-</a>
-
-</div>
-
-</div>
-
-</section>
-
-
-<div class="ad">
-Advertisement
-</div>
-
-
-<section id="screenshots">
-
-<div class="title">
-<small>Gallery</small>
-<h2>Game Screenshots</h2>
-<p>
-Official Google Play listings ke screenshots.
-</p>
-</div>
-
-<div class="gallery">
-
-<img
-src="https://play-lh.googleusercontent.com/B4Tcx8fwEnQLHwt4ZKJM2r-doxTv9T7JM-ECX_hGSVewX_yeh6Zau43Hg_rmubN7gppaNljWBfIfakRo1lVG%3Dw526-h296"
-alt="Indian Vehicles Simulator 3D screenshot">
-
-<img
-src="https://play-lh.googleusercontent.com/fnhE6UBW5j-YkpkFAl8_JA-6KeX_gNxRSTed8iBc-IhxwHqWPzyzQxozj2hd1MrTTLbquZQCyNJIWmzMhV5j0%3Dw526-h296"
-alt="Indian Vehicles Simulator 3D tractors screenshot">
-
-<img
-src="https://play-lh.googleusercontent.com/85PUt3t5mmhGJKFY4gVerTbrKE4IrKgGMT0rnD3L0KO8eH02KS-S46-AuoR1UqU_cxDtYr9haNApFrK0oIVQbxk%3Dw526-h296"
-alt="Indian Vehicles Simulator 3D vehicles screenshot">
-
-<img
-src="https://play-lh.googleusercontent.com/M4o6CcYA99VuosvGsPkMRpTaNIBbNqjR0lSBh6xyEz7ctq_GoKh_jF6elJgTYTCNoW-ee4u-GubgiANAu4Mi%3Dw526-h296"
-alt="Indian Desi Life Simulator 3D screenshot">
-
-<img
-src="https://play-lh.googleusercontent.com/Ok5NfD3PnIw3aO42c7uu7ptTvKzdDma722aEOdQOgfamjdzm8i2mgJK7WrYVKQxRl13ArsiBy2LemnOibnoESK4%3Dw526-h296"
-alt="Indian Tractor Driving Farm 3D screenshot">
-
-<img
-src="https://play-lh.googleusercontent.com/fSSijR88VvynSre5Rv5C0R8AsiVRVfWsna1HIXKymaaB6SljLobDg4EI8NxCldzlujDhSsQLKGIHLk2Ndql-og%3Dw526-h296"
-alt="Indian Tractor Driving Farm 3D village screenshot">
-
-</div>
-
-</section>
-
-
-<div class="about" id="about">
-
-<div class="about-inner">
-
-<div class="title">
-<small>About</small>
-<h2>About Indian Gaming Hub</h2>
-
-<p>
-Indian Gaming Hub ek gaming information website hai jahan
-Indian simulator games ke official pages, screenshots,
-features aur update information ko simple format mein
-present kiya jata hai.
-</p>
-</div>
-
-<div class="about-grid">
-
-<div class="about-card">
-<h3>Official Links</h3>
-<p>
-Game cards ke Play buttons users ko official Google Play
-listing par le jaate hain.
-</p>
-</div>
-
-<div class="about-card">
-<h3>Game Information</h3>
-<p>
-Har game ke features aur gameplay details ko alag section
-mein explain kiya gaya hai.
-</p>
-</div>
-
-<div class="about-card">
-<h3>Screenshots</h3>
-<p>
-Game gallery mein official store listings ke screenshots
-display kiye gaye hain.
-</p>
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-
-<div class="ad">
-Advertisement
-</div>
+        <div class="update-card">
+          <div class="date">FEATURED</div>
+          <h3>Indian Tractor Games</h3>
+          <p>
+            Discover tractor driving, farming missions, trolley jobs
+            and realistic countryside gameplay.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <section id="screenshots">
+    <div class="container">
+
+      <h2 class="section-title">Game Screenshots</h2>
+      <p class="section-subtitle">
+        Official Google Play screenshots
+      </p>
+
+      <div class="screenshots">
+
+        <img
+          src="https://play-lh.googleusercontent.com/B4Tcx8fwEnQLHwt4ZKJM2r-doxTv9T7JM-ECX_hGSVewX_yeh6Zau43Hg_rmubN7gppaNljWBfIfakRo1lVG%3Dw526-h296"
+          alt="Indian Vehicles Simulator 3D screenshot">
+
+        <img
+          src="https://play-lh.googleusercontent.com/fnhE6UBW5j-YkpkFAl8_JA-6KeX_gNxRSTed8iBc-IhxwHqWPzyzQxozj2hd1MrTTLbquZQCyNJIWmzMhV5j0%3Dw526-h296"
+          alt="Indian Vehicles Simulator 3D gameplay">
+
+        <img
+          src="https://play-lh.googleusercontent.com/85PUt3t5mmhGJKFY4gVerTbrKE4IrKgGMT0rnD3L0KO8eH02KS-S46-AuoR1UqU_cxDtYr9haNApFrK0oIVQbxk%3Dw526-h296"
+          alt="Indian Vehicles Simulator 3D vehicles">
+
+        <img
+          src="https://play-lh.googleusercontent.com/F3vba3Ve3eJenBjfZNUqHuoNym0S6lo7OEUXJM8JLULrpl6iF26TVQveEByFBOuIS5Lk16Vf2NO-yPi_D-_bdQ%3Dw526-h296"
+          alt="Indian Desi Life Simulator 3D">
+
+        <img
+          src="https://play-lh.googleusercontent.com/M4o6CcYA99VuosvGsPkMRpTaNIBbNqjR0lSBh6xyEz7ctq_GoKh_jF6elJgTYTCNoW-ee4u-GubgiANAu4Mi%3Dw526-h296"
+          alt="Indian Desi Life Simulator 3D gameplay">
+
+        <img
+          src="https://play-lh.googleusercontent.com/Ok5NfD3PnIw3aO42c7uu7ptTvKzdDma722aEOdQOgfamjdzm8i2mgJK7WrYVKQxRl13ArsiBy2LemnOibnoESK4%3Dw526-h296"
+          alt="Indian Tractor Driving Farm 3D">
+
+        <img
+          src="https://play-lh.googleusercontent.com/fSSijR88VvynSre5Rv5C0R8AsiVRVfWsna1HIXKymaaB6SljLobDg4EI8NxCldzlujDhSsQLKGIHLk2Ndql-og%3Dw526-h296"
+          alt="Indian Tractor Driving Farm 3D gameplay">
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <section id="about">
+    <div class="container">
+
+      <h2 class="section-title">About Indian Gaming Hub</h2>
+
+      <div class="about-box">
+
+        <p>
+          Indian Gaming Hub is a gaming information website focused on
+          Indian driving, farming, tractor and simulator games.
+        </p>
+
+        <p>
+          Here you can discover games, read about their features,
+          view screenshots and visit the official Google Play listing
+          to download or update the game.
+        </p>
+
+        <p>
+          We aim to provide simple and useful information for Indian
+          gaming fans in one place.
+        </p>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <section>
+    <div class="container">
+
+      <h2 class="section-title">Popular Searches</h2>
+      <p class="section-subtitle">
+        Indian gaming related searches
+      </p>
+
+      <div class="queries">
+
+        <div>Indian Vehicles Simulator 3D download</div>
+        <div>Indian Vehicles Simulator 3D latest update</div>
+        <div>Indian Vehicles Simulator 3D new update</div>
+        <div>Indian Vehicles Simulator 3D official game</div>
+        <div>Indian Desi Life Simulator 3D download</div>
+        <div>Indian Desi Life Simulator 3D update</div>
+        <div>Indian Desi Life Simulator 3D latest version</div>
+        <div>Indian tractor simulator game</div>
+        <div>Indian tractor driving game</div>
+        <div>Indian farming simulator game</div>
+        <div>Indian village simulator game</div>
+        <div>Indian car driving simulator</div>
+        <div>Indian open world driving game</div>
+        <div>Indian tractor game download</div>
+        <div>Indian farming game Android</div>
+        <div>Indian driving games Android</div>
+        <div>Indian simulator games</div>
+        <div>Indian village driving game</div>
+        <div>Indian tractor trolley game</div>
+        <div>Indian gaming updates</div>
+
+      </div>
+
+    </div>
+  </section>
 
 </main>
 
 
 <footer>
+  <div class="container">
 
-<div class="footer">
+    <p>
+      © 2026 Indian Gaming Hub. All rights reserved.
+    </p>
 
-<div class="footer-grid">
+    <p>
+      Game names, logos, images and trademarks belong to their respective
+      owners and developers. This website is an independent gaming
+      information website.
+    </p>
 
-<div>
-<h3>Indian Gaming Hub</h3>
-
-<p>
-Indian simulator games, gaming updates, screenshots aur
-official game links ka gaming platform.
-</p>
-</div>
-
-<div>
-<h3>Navigation</h3>
-<a href="#home">Home</a>
-<a href="#games">Games</a>
-<a href="#updates">Updates</a>
-<a href="#screenshots">Screenshots</a>
-</div>
-
-<div>
-<h3>Important</h3>
-<a href="#">Privacy Policy</a>
-<a href="#">Terms & Conditions</a>
-<a href="#">Disclaimer</a>
-<a href="#">Contact</a>
-</div>
-
-</div>
-
-<div class="copy">
-© 2026 Indian Gaming Hub. All Rights Reserved.
-</div>
-
-</div>
-
+  </div>
 </footer>
 
 
 <script>
+  function searchGames() {
 
-function toggleMenu(){
-document.getElementById("nav").classList.toggle("active");
-}
+    const input = document
+      .getElementById("gameSearch")
+      .value
+      .toLowerCase();
 
-function searchGames(){
+    const cards = document.querySelectorAll(".game-card");
 
-let input=document.getElementById("search").value.toLowerCase();
+    cards.forEach(function(card) {
 
-let cards=document.querySelectorAll(".card");
+      const name = card
+        .getAttribute("data-name")
+        .toLowerCase();
 
-cards.forEach(function(card){
+      if (name.includes(input)) {
+        card.classList.remove("hidden");
+      } else {
+        card.classList.add("hidden");
+      }
 
-let text=card.innerText.toLowerCase();
-
-card.style.display=text.includes(input) ? "" : "none";
-
-});
-
-}
-
+    });
+  }
 </script>
 
 </body>
