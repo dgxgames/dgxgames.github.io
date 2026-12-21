@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://gameupdatelink.github.io/indian-gaming-hub/sitemap.xml
+Sitemap: https://dgxgames.github.io/sitemap.xml
