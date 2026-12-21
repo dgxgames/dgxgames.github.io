@@ -7,3 +7,4 @@ a{color:var(--a)}nav a,footer a{margin-right:14px}.logo{font:900 26px Impact,sys
 .card{background:var(--card);border-radius:14px;padding:14px;text-decoration:none;color:var(--fg);border-bottom:5px solid var(--b)}
 .btn{display:inline-block;background:var(--b);color:#17163a;padding:12px 22px;border-radius:10px;font-weight:700;text-decoration:none;margin:24px 0}
 .ad{margin:40px 0;min-height:110px;border:1px dashed #888;text-align:center}.note{font-size:14px;border-left:4px solid var(--b);padding-left:10px}
+img{max-width:100%;vertical-align:middle}.card img{border-radius:8px;margin-bottom:6px}main>img{width:100%;max-width:480px;border-radius:14px}
